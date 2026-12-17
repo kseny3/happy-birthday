@@ -1,0 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f9efeb;
+    color: #76565a;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+.intro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background:
+        linear-gradient(rgba(255,244,240,0.65), rgba(255,240,237,0.85)),
+        url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1600');
+    background-size: cover;
+    background-position: center;
+}
+
+.flowers {
+    font-size: 45px;
+    margin-bottom: 30px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.intro h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 10vw, 100px);
+    color: #a45e70;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.intro h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(38px, 7vw, 65px);
+    font-weight: normal;
+    margin-bottom: 25px;
+    color: #8d5964;
+}
+
+.intro p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+button {
+    background: #ad7180;
+    color: white;
+    border: 1px solid #fff;
+    padding: 17px 35px;
+    border-radius: 40px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 8px 25px rgba(130, 75, 90, 0.2);
+}
+
+button:hover {
+    background: #895463;
+    transform: translateY(-4px);
+}
+
+.main-content {
+    min-height: auto;
+    padding: 0;
+    text-align: center;
+    background: #fbf2ee;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.main-content h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #a45e70;
+    margin-bottom: 25px;
+}
+
+.main-content p {
+    font-size: 16px;
+    line-height: 2;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@media (max-width: 600px) {
+    .intro p {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.welcome-section,
+.letter-section,
+.wishes-section,
+.gallery-section,
+.together-section,
+.final-section {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.welcome-section {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f8e7e4, #fff8f2);
+}
+
+.small-caption {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #b17c83;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.welcome-section h1,
+.letter-section h2,
+.wishes-section h2,
+.gallery-section h2,
+.together-section h2,
+.final-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+    font-size: clamp(45px, 8vw, 75px);
+    color: #a45e70;
+    margin-bottom: 25px;
+}
+
+.decorative-line {
+    color: #bd8792;
+    margin-bottom: 30px;
+}
+
+.welcome-text {
+    max-width: 550px;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.scroll-link {
+    margin-top: 40px;
+    color: #a45e70;
+    text-decoration: none;
+    border-bottom: 1px solid #bd8792;
+    padding-bottom: 7px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.letter-section {
+    background: #fffaf6;
+}
+
+.letter-card {
+    max-width: 750px;
+    margin: 35px auto 0;
+    padding: 45px;
+    background: #f9eeeb;
+    border: 1px solid #e8d2cf;
+    box-shadow: 0 15px 40px rgba(130, 75, 90, 0.08);
+    line-height: 2;
+    font-size: 14px;
+    text-align: left;
+}
+
+.letter-card p {
+    margin-bottom: 20px;
+}
+
+.signature {
+    color: #a45e70;
+    font-style: italic;
+}
+
+.wishes-section {
+    background: #f6e8e5;
+}
+
+.wishes-grid {
+    max-width: 950px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.wish-card {
+    background: #fffaf6;
+    padding: 30px 18px;
+    border-radius: 100px 100px 20px 20px;
+    box-shadow: 0 8px 25px rgba(130, 75, 90, 0.06);
+    transition: 0.4s;
+}
+
+.wish-card:hover {
+    transform: translateY(-8px);
+}
+
+.wish-card span {
+    font-size: 35px;
+}
+
+.wish-card h3 {
+    margin: 15px 0;
+    color: #a45e70;
+    font-weight: 500;
+}
+
+.wish-card p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.gallery-section {
+    background: #fffaf6;
+}
+
+.gallery-subtitle {
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.photo-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+    border: 7px solid white;
+    background: white;
+    box-shadow: 0 8px 25px rgba(100, 60, 60, 0.12);
+    transition: 0.4s;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.03);
+}
+
+.together-section {
+    background: #f6e8e5;
+}
+
+.together-photos {
+    max-width: 900px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.together-photos img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border: 8px solid white;
+    box-shadow: 0 10px 30px rgba(100, 60, 60, 0.12);
+}
+
+.final-section {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f5dfdf, #fff5ed);
+}
+
+.final-flower {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.final-section p {
+    max-width: 500px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.final-hearts {
+    margin: 30px;
+    color: #b77989;
+    font-size: 30px;
+}
+
+.final-section span:last-child {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a45e70;
+}
+
+@media (max-width: 650px) {
+    .welcome-section,
+    .letter-section,
+    .wishes-section,
+    .gallery-section,
+    .together-section,
+    .final-section {
+        padding: 65px 20px;
+    }
+
+    .letter-card {
+        padding: 25px 20px;
+    }
+
+    .wishes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .wish-card {
+        padding: 25px 12px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .photo-grid img {
+        height: 220px;
+    }
+
+    .together-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .together-photos img {
+        height: 320px;
+    }
+}
+.welcome-section {
+    min-height: 75vh;
+    padding: 60px 20px;
+}
+.together-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.together-photos img {
+    width: 100%;
+    height: auto !important;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    border: 8px solid white;
+    background: white;
+}
+
+@media (max-width: 650px) {
+    .together-photos {
+        grid-template-columns: 1fr;
+    }
+
+    .together-photos img {
+        height: auto !important;
+    }
+}
+/* Падающие праздничные украшения */
+
+.falling-item {
+    position: fixed;
+    top: -60px;
+    z-index: 9999;
+    pointer-events: none;
+    user-select: none;
+    animation: falling linear forwards;
+    will-change: transform;
+}
+
+@keyframes falling {
+    0% {
+        transform: translate3d(0, -50px, 0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translate3d(35px, 50vh, 0) rotate(180deg);
+    }
+
+    100% {
+        transform: translate3d(-25px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
